@@ -1,0 +1,47 @@
+# Keil / ARM build outputs (source + .uvprojx are tracked; release HEX is under firmware/releases)
+firmware/MDK-ARM/L00_blink/
+firmware/MDK-ARM/DebugConfig/
+firmware/MDK-ARM/RTE/
+*.uvguix.*
+*.uvoptx
+*.axf
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.lst
+*.htm
+*.build_log.htm
+build.log
+flash.log
+
+# Python / training runtime artifacts
+.venv/
+__pycache__/
+*.pyc
+k230/training/runs/
+k230/training/ultralytics_config/
+k230/training/dataset/
+k230/training/private_data/
+k230/training/yolov8n.pt
+k230/training/claw_yolov8n_best.pt
+k230/training/claw_yolov8n_best.onnx
+k230/training/tmp/
+k230/training/gmodel_dump_dir/
+
+# Host runtime/private state
+host/上位机_运行日志.txt
+host/上位机_错误.log
+host/arm_poses.json.user
+
+# Local backups / diagnostics / OS files
+*.bak
+*.bak*
+*.log
+*.tmp
+.~*
+Thumbs.db
+desktop.ini
+.DS_Store

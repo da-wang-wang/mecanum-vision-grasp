@@ -1,0 +1,3 @@
+c612cbeb0a249a22df88e50c772f8f06269eb1ffcdec4b92bff6278c233abda2 *hardware/gerber/四轴机械臂小车_Gerber.zip
+687dc95f18342cf950315ec13edb466c8d6666a06ed327bbc50a3595213a47f8 *k230/models/claw_yolov8n_best.kmodel
+873e5231c50f70b0f4ea3189fc18c403140e9fe6fd67bb250ecc999b7a261ff3 *firmware/releases/L00_blink.hex
