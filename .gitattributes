@@ -1,0 +1,12 @@
+# Normalize text sources to LF in the repository, keep binary deliverables byte-exact.
+* text=auto
+*.hex binary
+*.bin binary
+*.kmodel binary
+*.zip binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.pt binary
+*.onnx binary
+*.xlsx binary
