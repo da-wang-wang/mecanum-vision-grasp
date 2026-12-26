@@ -1,5 +1,11 @@
 # Mecanum Vision Grasp · 麦克纳姆轮视觉抓取小车
 
+**项目归属：25自动化4班 聂忠敏｜在肖浩文毕业设计原始资料基础上复刻改进**
+
+> [!CAUTION]
+> **打板前必读：随附 Gerber 版本的电源模块位置有已知装配偏差，不能直接打板/直接插装！**  
+> 图中红圈标出的排针/插座位置与实际电源模块对不上，**实车约有几厘米（cm）偏差，电源模块插不上，无法直接对装**。本仓库原样保留 Gerber 只是留档；投板前请按实物电源模块尺寸、针脚位置和封装重新核对并修正设计。警示圈注图见 [Gerber 警示图](hardware/gerber/00_打板前必看_电源模块位置偏差.png)，详细说明见 [打板前必读](hardware/gerber/打板前必读_电源模块位置偏差.md)。
+
 > **K230 视觉感知 × STM32 实时控制 × 蓝牙上位机**  
 > 红块颜色闭环靠近 → 机械臂自动夹取 → A/B/C 同步转移、夹爪最后松开 → 360° 扫描补盲
 
@@ -193,7 +199,7 @@ V/H/T → 标定检查 → DRIVE(2)直行
 - **改参数**：只改 `firmware/Core/Inc/robot_config.h`；**不要**直接在控制函数里散写数字。
 - **理解状态变量**：`firmware/Core/Inc/robot_state.h` 的 `VisionData`、`VisionRx`、`VisionNavState g_nav`。
 - **读代码顺序**：`docs/CODE_WALKTHROUGH.md` 按“时钟→收帧→标定→靠近→抓取→放置→扫描”给出函数和行号。
-- **硬件打板**：`hardware/gerber/四轴机械臂小车_Gerber.zip`（原样归档，SHA-256 `C612CBEB…33ABDA2`）；贴片/BOM 和实物验证请以原始设计资料为准。
+- **硬件打板**：`hardware/gerber/四轴机械臂小车_Gerber.zip`（原样归档，SHA-256 `C612CBEB…33ABDA2`）；⚠️ **该版本电源模块接口位置有数厘米偏差、插不上，打板前必须先看同目录警示图和必读说明并修正**；贴片/BOM 和实物验证请以原始设计资料为准。
 - **答辩/简历**：见 [docs/RESUME_AND_INTERVIEW.md](docs/RESUME_AND_INTERVIEW.md) 和 [docs/PROVENANCE.md](docs/PROVENANCE.md)，可直接改写成简历项目经历。
 
 ## 来源与许可声明（请先读）
